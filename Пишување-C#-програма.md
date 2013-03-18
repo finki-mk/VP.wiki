@@ -2,13 +2,14 @@
 
 ### Visual C# 2010 Express Edition
 
-[Visual C# 2010 Express Edition](http://i.imgur.com/KsFfE4b)
+
+[Visual C# 2010 Express Edition](http://i.imgur.com/KsFfE4b.png)
 
 [Download link](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-csharp-express)
 
 ### Креирање едноставна конзолна апликација
 
-[Imgur](http://i.imgur.com/KsFfE4b)
+[Imgur](http://i.imgur.com/KsFfE4b.png)
 
 1. Креирајте проект конзолна апликација преку избор на 
  `File -> New Project`
@@ -25,7 +26,7 @@
 
 4. Изберете `Debug -> Start Debugging`. По неколку моменти ќе го погледнете следниот прозорец.
 
-[Imgur](http://i.imgur.com/mgUG2Rl)
+[Imgur](http://i.imgur.com/mgUG2Rl.png)
 
 5. Притеснете го било кое копче за да излезете од апликацијата.
 
@@ -33,27 +34,27 @@
 
 Во Solution Explorer се прикажани сите датотеки од кои се состои еден проект.
 
-[Imgur](http://i.imgur.com/3mDttcJ)
+[Imgur](http://i.imgur.com/3mDttcJ.png)
 
-[Imgur](http://i.imgur.com/ZxQr27u)
+[Imgur](http://i.imgur.com/ZxQr27u.png)
 
 ### The Properties Window
 
 Во Properties Window се прикажуваат дополнителни информации за сѐ што е селектирано.
 
-[Imgur](http://i.imgur.com/rCAXrI3)
+[Imgur](http://i.imgur.com/rCAXrI3.png)
 
 ### The Error List Window
 
 Во Error List Window се прикажуваат сите грешки (errors) и предупредувања (warnings) во проектот.
 
-[Imgur](http://i.imgur.com/euK1ko6)
+[Imgur](http://i.imgur.com/euK1ko6.png)
 
 ## Креирање едноставна Windows Forms апликација
 
 ### Windows Forms апликации
 
-[Imgur](http://i.imgur.com/O4abmmA)
+[Imgur](http://i.imgur.com/O4abmmA.png)
 
 ### Креирање Windows Forms апликација
 
@@ -70,8 +71,8 @@
 5. Кликнете на копчето за да се отвори дијалогот со пораката.
 6. Кликнете OK и исклучете ја апликацијата со клик на X во десниот горен агол како кај сите стандардни Windows апликации.
 
-[Imgur](http://i.imgur.com/PE4VMQP)
+[Imgur](http://i.imgur.com/PE4VMQP.png)
 
 ### Windows Forms code behind
 
-[Imgur](http://i.imgur.com/PQybvsI)
+[Imgur](http://i.imgur.com/PQybvsI.png)
