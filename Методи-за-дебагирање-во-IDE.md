@@ -1,9 +1,8 @@
-## Видови на грешки
+### Видови на грешки
 
-### Синтаксички грешки
-    
-* Compile-time errors
- - Грешки при извршување
+* Синтаксички грешки  
+ - Compile-time errors
+* Грешки при извршување
  - Run-time errors
  - Fatal errors
 * Логички грешки
@@ -38,24 +37,25 @@
 ### Дебагирање со прекинување на извршувањето
 
 * Паузирање на извршувањето на програмата (Pause)
-\includegraphics[scale=0.35]{images/start}
-\includegraphics[scale=0.35]{images/pause}
+![Start debugging](http://i.imgur.com/YgvAaZr.png)
+![Pause debugging](http://i.imgur.com/hiipb1H.png)
 
 * Breakpoints - се паузира извршувањето на програмата кога ќе се достигне оваа точка од програмата
 * Додавање на breakpoints
  - Лев клик на левиот дел линијата на која сакаме да додадеме
  - Десен клик на линијата и изберете `Breakpoint -> Insert Breakpoint`
 
-\includegraphics[scale=0.35]{images/breakpoint}
+![Pause debugging](http://i.imgur.com/VIEbcFw.png)
 
 ### Следење на содржината на променливите
 
 Наједноставен начин со поставување на покажувачот над променливата чија што содржина сакаме да ја видиме
 
-\includegraphics[scale=0.5]{images/pointer}
+![Pointer](http://i.imgur.com/79Ceklg.png)
 
 ### Постепено извршување на кодот
-\includegraphics[scale=0.5]{images/steps}
+
+![Steps](http://i.imgur.com/VIEbcFw.png)
 
 Во моментот кога ќе се паузира извршувањето на програмата на Breakpoint извршувањето може да продолжи на три начини:
 
@@ -65,14 +65,14 @@
 
 ### Immediate и Command Windows
 
-\includegraphics[scale=0.5]{images/immediate}
+![Immediate window](http://i.imgur.com/Rr3LmtL.png)
 
 * Овозможуваат евалуирање на C# изрази и извршување на разни команди
 * Можност за менување на вредноста на променливите преку Immediate Window
 
 ### Call Stack Window
 
-\includegraphics[scale=0.4]{images/call_stack}
+![Call stack](http://i.imgur.com/vxyGEI3.png)
 
 Прикажува хиерархија на функциски повици во извршувањето на програмата.
 
@@ -114,4 +114,3 @@
 2. Ако постои `catch` блок се проверува дали типот на исклучокот кој го прима како параметар соодветствува на фрлениот исклучок. Ако не постои `catch` блок, тогаш мора да постои `finally` блок кој се извршува.  
 3. Ако `catch` блок се совпадне со типот на исклучокот, тога се извшува кодот кој го содржи овој блок, а потоа се извршува `finally` блокот ако постои.
 4. Ако не постои `catch` блок кој соодветствува на типот на исклучокот, тогаш се извршува кодот на `finally` ако постои.
-
