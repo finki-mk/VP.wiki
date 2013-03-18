@@ -2,14 +2,13 @@
 
 ### Visual C# 2010 Express Edition
 
-
-[Visual C# 2010 Express Edition](http://i.imgur.com/KsFfE4b.png)
+![Visual C# 2010 Express Edition](http://i.imgur.com/KsFfE4b.png)
 
 [Download link](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-csharp-express)
 
 ### Креирање едноставна конзолна апликација
 
-[Imgur](http://i.imgur.com/KsFfE4b.png)
+![Imgur](http://i.imgur.com/KsFfE4b.png)
 
 1. Креирајте проект конзолна апликација преку избор на 
  `File -> New Project`
@@ -26,7 +25,7 @@
 
 4. Изберете `Debug -> Start Debugging`. По неколку моменти ќе го погледнете следниот прозорец.
 
-[Imgur](http://i.imgur.com/mgUG2Rl.png)
+![Imgur](http://i.imgur.com/mgUG2Rl.png)
 
 5. Притеснете го било кое копче за да излезете од апликацијата.
 
@@ -34,7 +33,7 @@
 
 Во Solution Explorer се прикажани сите датотеки од кои се состои еден проект.
 
-[Imgur](http://i.imgur.com/3mDttcJ.png)
+![Imgur](http://i.imgur.com/3mDttcJ.png)
 
 [Imgur](http://i.imgur.com/ZxQr27u.png)
 
