@@ -27,7 +27,9 @@
 ### Дебагирање без прекинување на извршувањето
 
 Се сеќавате на `printf`
-    Console.WriteLine("Povikana e funkcijata doSomething().");
+```csharp
+Console.WriteLine("Povikana e funkcijata doSomething().");
+```
 
 ### Outputting Debugging Information
 
@@ -37,27 +39,28 @@
 ### Дебагирање со прекинување на извршувањето
 
 * Паузирање на извршувањето на програмата (Pause)
-![Start debugging](http://i.imgur.com/YgvAaZr.png)
-![Pause debugging](http://i.imgur.com/hiipb1H.png)
+
+  ![Start debugging](http://i.imgur.com/YgvAaZr.png)
+  ![Pause debugging](http://i.imgur.com/hiipb1H.png)
 
 * Breakpoints - се паузира извршувањето на програмата кога ќе се достигне оваа точка од програмата
 * Додавање на breakpoints
  - Лев клик на левиот дел линијата на која сакаме да додадеме
  - Десен клик на линијата и изберете `Breakpoint -> Insert Breakpoint`
 
-![Pause debugging](http://i.imgur.com/VIEbcFw.png)
+  ![Pause debugging](http://i.imgur.com/VIEbcFw.png)
 
 ### Следење на содржината на променливите
 
 Наједноставен начин со поставување на покажувачот над променливата чија што содржина сакаме да ја видиме
 
-![Pointer](http://i.imgur.com/79Ceklg.png)
+  ![Pointer](http://i.imgur.com/79Ceklg.png)
 
 ### Постепено извршување на кодот
 
-![Steps](http://i.imgur.com/VIEbcFw.png)
+  ![Steps](http://i.imgur.com/VIEbcFw.png)
 
-Во моментот кога ќе се паузира извршувањето на програмата на Breakpoint извршувањето може да продолжи на три начини:
+Во моментот кога ќе се паузира извршувањето на програмата на `Breakpoint` извршувањето може да продолжи на три начини:
 
 * `Step Into (F11)`: Се извршува и се преминува на следната наредба.
 * `Step Over (F10)`: Слично на Step Into, но не влегува во други блокови код како што се функциите и методите.
@@ -65,30 +68,30 @@
 
 ### Immediate и Command Windows
 
-![Immediate window](http://i.imgur.com/Rr3LmtL.png)
+  ![Immediate window](http://i.imgur.com/Rr3LmtL.png)
 
 * Овозможуваат евалуирање на C# изрази и извршување на разни команди
 * Можност за менување на вредноста на променливите преку Immediate Window
 
 ### Call Stack Window
 
-![Call stack](http://i.imgur.com/vxyGEI3.png)
+  ![Call stack](http://i.imgur.com/vxyGEI3.png)
 
 Прикажува хиерархија на функциски повици во извршувањето на програмата.
 
 ### Справување со грешки (Error Handling)
 
 Справување со грешки (Error Handling) ги означува техниките на справување со исклучоците (exceptions) кои настануваат при извршувањето на програмата.
-
+```csharp
    int[] myArray = { 1, 2, 3, 4 };
    int myElem = myArray[4];
-
+```
 Извршувањето на овој сегмент код ја прикажува следнава порака за грешка:
 
 `Index was outside the bounds of the array`
 
 ### `try. . .catch. . .finally`
-
+```csharp
     try
     {
         ...
@@ -101,7 +104,7 @@
     {
         ...
     }
-
+```
 Може да постојат и само `try` и `finally` блокови без `catch` блок, или пак `try` блок со повеќе `catch` блокови. Ако постојат еден или повеќе `catch` блокови, тогаш `finally` блокот е опционален, ако не тогаш е задолжителен.
 
 * `try` - Содржи код кој може да „фрли“ (throw) исклучоци (`throw` е клучното зборче во C# кое кажува дека се „генерира“ или се „предизвикува“ исклучок)
