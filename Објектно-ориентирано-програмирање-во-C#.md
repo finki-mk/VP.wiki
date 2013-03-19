@@ -4,6 +4,5 @@
 * `addSong` - за додавање нова песна во албумот
 * `findSong` - за пребарување песна во албумот (ако не се пронајде песната се фрла исклучок од тип `SongNotFoundException`)
 
-```csharp:https://raw.github.com/tdelev/VP/master/SongsAndAlbums/SongsAndAlbums/Song.cs```
 
 $2^2$
