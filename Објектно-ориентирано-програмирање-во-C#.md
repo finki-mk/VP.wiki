@@ -3,3 +3,5 @@
 Во класата албум да се напишат следните методи:
 * `addSong` - за додавање нова песна во албумот
 * `findSong` - за пребарување песна во албумот (ако не се пронајде песната се фрла исклучок од тип `SongNotFoundException`)
+
+```csharp:VP/SongsAndAlbums/SongsAndAlbums/Song.cs```
