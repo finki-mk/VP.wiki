@@ -6,6 +6,7 @@
 2. [Методи на дебагирање во IDE](wiki/Методи-за-дебагирање-во-IDE)
 3. [Објектно-ориентирано програмирање во C# (Класи и објекти)](wiki/Објектно-ориентирано-програмирање-во-C%23)
 4. [WindowsForms, ListBox, CheckedListBox](wiki/Windows-Forms-ListBox-CheckedListBox-Листа-на-држави)
+5. [WindowsForms, Multiple Forms, Sports Bets](wiki/Windows-Forms-Multiple-Forms-Sports-Bets)
 
 ## Лабораториски вежби
 
