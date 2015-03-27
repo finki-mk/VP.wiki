@@ -2,11 +2,12 @@
 
 ## Аудиториски вежби
 
-1. [Пишување C# програма и основи на VS 2010](wiki/Пишување-C%23-програма-и-основи-на-VS-2010)
-2. [Методи на дебагирање во IDE](wiki/Методи-за-дебагирање-во-IDE)
-3. [Објектно-ориентирано програмирање во C# (Класи и објекти)](wiki/Објектно-ориентирано-програмирање-во-C%23)
-4. [WindowsForms, ListBox, CheckedListBox](wiki/Windows-Forms-ListBox-CheckedListBox-Листа-на-држави)
-5. [WindowsForms, Multiple Forms, Sports Bets](wiki/Windows-Forms-Multiple-Forms-Sports-Bets)
+1. [Пишување C# програма и основи на VS 2010](wiki/Аудиториска-вежба-1)
+2. [Методи на дебагирање во IDE](wiki/Аудиториска-вежба-2)
+3. [Објектно-ориентирано програмирање во C# (Класи и објекти)](wiki/Аудиториска-вежба-3)
+4. [WindowsForms, ListBox, CheckedListBox](wiki/Аудиториска-вежба-4)
+5. [WindowsForms, Multiple Forms, Sports Bets](wiki/Аудиториска-вежба-5)
+5. [Валидација и пример колоквиумска задача](wiki/Аудиториска-вежба-6)
 
 ## Лабораториски вежби
 
