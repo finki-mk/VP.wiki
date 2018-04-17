@@ -8,7 +8,8 @@
 4. [WindowsForms, ListBox, CheckedListBox](wiki/Аудиториска-вежба-4)
 5. [WindowsForms, Multiple Forms, Sports Bets](wiki/Аудиториска-вежба-5)
 6. [Валидација и пример колоквиумска задача](wiki/Аудиториска-вежба-6)
-7. [Цртање форми](wiki/Аудиториска-вежба-7)
+7. [Timer - Hangman](https://github.com/finki-mk/VP/tree/master/Hangman)
+8. [Цртање форми](https://github.com/finki-mk/VP/tree/master/DrawingObjects)
 
 ## Лабораториски вежби
 
